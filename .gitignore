@@ -1,0 +1,97 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.*.local
+
+# Logs
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Build output
+dist/
+build/
+.vite/
+.vitest/
+.cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/dist/
+
+# Databases
+*.sqlite
+*.db
+dump.rdb
+
+# Coverage
+coverage/
+coverage-final.json
+
+# Misc
+*.tgz
+*.log
+*.tmp
+npm-debug.log*
+.env.local
+
+# System files
+Thumbs.db
+
+# Ignore local VS Code workspace storage
+.vscode/*
+!/.vscode/settings.json
+
+# Ignore secrets & OS specific
+*.pem
+*.key
+
+# JetBrains
+*.iml
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Others
+.sass-cache/
+/.pnp/
+.pnp.js
+
+# temp
+tmp/
+temp/
+
+# Deployment files (optional)
+.vercel
+.render
+
